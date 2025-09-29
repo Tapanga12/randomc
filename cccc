@@ -1,0 +1,35 @@
+#include stdio.h
+
+int main() {
+    FILE *file; // Help access the original file and reverse file 
+    FILE *reverse;
+
+    char filename[1024];
+    char reversename[1024];
+    //scan file
+    //open file, read file, return file pointer 
+    //do the same with reverse but instead write to it 
+
+    //check with null to make sure file opens 
+
+    if (file == NULL || reverse == NULL)
+    {
+        printf("Error opening files\n");
+        return 1; //maybe diff
+    }
+
+    //seeked and tell the lenght of the fiel 
+    //thats how they move back in the file 
+    
+    while (length > 0)
+    {
+        length--;
+    }
+
+
+
+    return 0;
+}
+
+
+
